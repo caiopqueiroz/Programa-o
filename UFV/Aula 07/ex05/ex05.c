@@ -11,7 +11,7 @@ int main() {
         float notas[3];
     } aluno;
 
-    int total = 1;
+    int total = 5;
 
     aluno alunos[total];
 
@@ -32,11 +32,15 @@ int main() {
         }
     }
 
-    for (int contador = 0; contador < 3; contador++) {
+    for (int contador = 0; contador < total; contador++) {
 
-        printf("%.2f ", alunos[0].notas[contador]);
+        printf("Aluno: %sNotas: ", alunos[contador].nome);
 
-        // FUNCIONOU!
+        for (int nota = 0; nota < 3; nota++) {
+
+            printf("%.2f ", alunos[contador].notas[nota]);
+
+        }
     }
 
     return 0;
