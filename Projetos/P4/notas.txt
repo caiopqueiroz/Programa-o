@@ -1,0 +1,20 @@
+Algoritmo em que o usuário digita uma cidade e é mostrado como está o clima neste lugar
+
+Usar a API OpenWheaterMap
+
+O que eu preciso saber antes?
+- O que são API?
+São interfaces intermediadoras da comunicação entre sistemas. Por exemplo: uma API pode ser responsável por fazer com que o meu programa tenha acesso a um banco de dados online com informações sobre o clima de várias cidades no mundo.
+
+- Como integrar uma API nos meus códigos?
+A sintaxe depende da linguagem de programação usada
+
+- Qual a melhor linguagem para fazer isso?
+Vou utilzar Python
+
+- O que são arquivos JSON?
+É um tipo de extensão de arquivo utlizada para enviar ou receber informações. Por exemplo: a informação que eu preciso receber da API sobre o clima chegará até mim por um arquivo JSON
+
+- Como integrar APIs com Python?
+1 ) Instalar a biblioteca necessária: pip install requests
+2 ) Instalar a API do tw_dev_server
